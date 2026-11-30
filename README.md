@@ -62,10 +62,10 @@ Output screenshots are available in this repository.
 - Remote electrical appliance control
 
 ## 10. Author
-Nedhiya Fathima S
-Internet Of Things
-B.E Electronics and Communication Engineering
+
 
 **Nedhiya Fathima S.**
+
+Internet Of Things
 
 Electronics and Communication Engineering
